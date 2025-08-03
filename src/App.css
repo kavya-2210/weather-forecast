@@ -1,0 +1,22 @@
+.App {
+  text-align: center;
+  font-family: Arial;
+}
+
+input {
+  padding: 8px;
+  margin-right: 8px;
+}
+
+button {
+  padding: 8px;
+}
+
+.weather-card,
+.forecast-item {
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  width: 300px;
+  border-radius: 8px;
+}
